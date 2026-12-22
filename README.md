@@ -1,10 +1,32 @@
-# Agent Office
+<h1 align="center">Agent Office</h1>
 
-Watch a coding task unfold in a miniature 3D office. A file read takes the robot to the bookshelf. An edit takes it to the laptop. A test run lights up the workbench. Click a timeline entry for the evidence behind it.
+<p align="center">Watch your coding agents work in a miniature pixel-art office.</p>
+
+<p align="center">
+  <a href="#run-locally">Run locally</a> ·
+  <a href="#explore-the-office">Explore the office</a> ·
+  <a href="#watch-local-agents">Supported agents</a> ·
+  <a href="#connect-another-agent">Agent bridge</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sharvindev6-hue/Agent-Office/actions/workflows/check.yml"><img src="https://github.com/sharvindev6-hue/Agent-Office/actions/workflows/check.yml/badge.svg?branch=main" alt="Check Agent Office workflow status"></a>
+</p>
+
+![Pixel fixes a cart total in the sunset studio with a replay timeline alongside the room](docs/screenshots/solo-demo.png)
+
+A file read takes Pixel to the bookshelf. An edit takes it to the laptop. A test run lights up the workbench. Select a timeline entry to see the reported action and any available details.
 
 ## Run locally
 
-Install Node.js 24, then open **Start Agent Office.cmd** on Windows or **Start Agent Office.command** on macOS. On Linux, run `sh start-agent-office.sh`. You can also run `npm run open` from the project folder. The launcher installs dependencies on the first run and opens the browser. Leave its terminal open while you use the viewer.
+Install Node.js 24, then run the launcher from the project folder. It installs dependencies on the first run and opens the browser. Keep the launcher terminal open while you use the viewer.
+
+| Platform | Launcher |
+| --- | --- |
+| Windows | Open [Start Agent Office.cmd](Start%20Agent%20Office.cmd) |
+| macOS | Open [Start Agent Office.command](Start%20Agent%20Office.command) |
+| Linux | Run `sh start-agent-office.sh` |
+| Any platform | Run `npm run open` |
 
 For a manual start, run
 
@@ -13,17 +35,22 @@ npm ci
 npm run dev
 ```
 
-Open [Agent Office](http://127.0.0.1:4317). After the first build, `npm start` serves it again. The isometric pixel renderer projects 3D furniture onto a 384 × 298 Canvas. All fonts, sprites and room details are local.
+Open [Agent Office](http://127.0.0.1:4317). After the first build, `npm start` serves it again.
+
+## Explore the office
+
+Select **Solo demo** to replay a cart bug fix, or **Team demo** to follow a handoff between agents. Both demos use scripted events and work without a coding agent.
 
 Pixel works in a sunset studio. Nova has a garden workshop with a window desk. Echo floats through a night lab with twin monitors and server racks. Speech bubbles show an assigned task or the last reported action. The timeline keeps the details.
 
-The live office starts empty. Work in your usual editor or terminal. New session events appear automatically. Use **View company** to see all reported agents without interrupting the office you are watching. Company view groups offices by parent and renders up to six rooms per floor. Click a room to focus its timeline.
-
-For a walkthrough without a CLI, select **Solo demo** or **Team demo**. These use scripted examples only.
+| Company view | Echo’s office |
+| --- | --- |
+| ![Company view with Nova’s garden workshop and Echo’s night lab](docs/screenshots/company-view.png) | ![Echo in the night lab with a timeline entry assigning the cart tests](docs/screenshots/echo-office.png) |
+| See agents grouped by parent, with up to six rooms per floor. | Select a room to inspect that agent’s timeline. |
 
 ## Watch local agents
 
-Start the viewer before working. Keep prompting your agents in their own apps. The server watches new activity across all local projects in the following locations, starting at the end of existing files. Closing the viewer leaves agents running.
+The live office starts empty. Start the viewer before working, then keep prompting your agents in your usual editor or terminal. New session events appear automatically. Select **View company** to see all reported agents. The server watches for new activity across local projects in the locations below, starting at the end of existing files. Closing the viewer leaves agents running.
 
 | Source | Local activity |
 | --- | --- |
