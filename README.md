@@ -17,9 +17,11 @@
 
 A file read takes Pixel to the bookshelf. An edit takes it to the laptop. A test run lights up the workbench. Select a timeline entry to see the reported action and any available details.
 
+The neighborhood has a slowly turning windmill, a rippling flag, birds in flight, and swaying hedges. Inside the office, string lights twinkle and dust catches the sunlight.
+
 ## Run locally
 
-Install Node.js 24, then run the launcher from the project folder. It installs dependencies on the first run and opens the browser. Keep the launcher terminal open while you use the viewer.
+Clone or download this repository and install Node.js 24. Run the launcher from the project folder. It installs dependencies on the first run and opens the browser. Keep the launcher terminal open while you use the viewer.
 
 | Platform | Launcher |
 | --- | --- |
@@ -63,7 +65,7 @@ The server honors CODEX_HOME, CLAUDE_CONFIG_DIR, GEMINI_CLI_HOME and XDG_DATA_HO
 
 ## Connect another agent
 
-Open **Sources**, expand **Other tools** and copy the private URL. Hook your agent's tool callbacks to send one JSON POST per reported action. Send display-safe labels, short stable agent names and no credentials. The URL expires when the server stops.
+Open **Sources**, expand **Another tool or a remote workspace** and select **Copy bridge URL**. Hook your agent's tool callbacks to send one JSON POST per reported action. Send display-safe labels, short stable agent names and no credentials. The URL expires when the server stops.
 
 ```js
 await fetch(process.env.OFFICE_URL, {
