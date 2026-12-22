@@ -1,0 +1,29 @@
+{
+  "name": "agent-office",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "open": "node launch.mjs",
+    "dev": "npm run build && node server.mjs",
+    "start": "node server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "latest",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "express": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "playwright": "latest",
+    "prettier": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}
